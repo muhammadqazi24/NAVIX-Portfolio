@@ -102,8 +102,8 @@ For project-related inquiries, collaboration, or access requests, please contact
 
 ## Contact
 
-- **Professional Email:** [Add your professional email]
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Professional Email:** muhammadahmad2442004@gmail.com
+- **LinkedIn:** www.linkedin.com/in/muhammad-ahmad-qazi-865230210
 
 See [CONTACT.md](CONTACT.md) for contact information.
 
